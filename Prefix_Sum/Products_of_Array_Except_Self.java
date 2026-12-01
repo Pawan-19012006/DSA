@@ -15,7 +15,7 @@
 
 // Output: [48,24,12,8]
 // Example 2:
-
+s
 // Input: nums = [-1,0,1,2,3]
 
 // Output: [0,-6,0,0,0]
